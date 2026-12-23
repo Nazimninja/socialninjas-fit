@@ -38,7 +38,7 @@ export default function Landing() {
   const faqs = [
     {
       q: "What makes Fit Ninja different from typical workout apps?",
-      a: "Most fitness apps are either digital notebooks or complicated spreadsheets full of robotic jargon. Fit Ninja gives you 5,300+ looping animated video guides for every gym movement, automatic 'Lift Heavier' progression recommendations, distraction-free full-screen rest timers, muscle recovery maps, and customized meal plans — all designed for fast, focused gym execution."
+      a: "Most fitness apps are either digital notebooks or complicated spreadsheets full of robotic jargon. Fit Ninja gives you 4,000+ looping animated video guides for every gym movement, automatic 'Lift Heavier' progression recommendations, distraction-free full-screen rest timers, muscle recovery maps, and customized meal plans — all designed for fast, focused gym execution."
     },
     {
       q: "How does Fit Ninja keep my workouts focused and distraction-free?",
@@ -58,7 +58,7 @@ export default function Landing() {
     },
     {
       q: "How much does Fit Ninja cost?",
-      a: "Right now, you can get the Fit Ninja Launch Pass for just ₹99 for your first month (less than ₹4/day). After month 1, your membership renews automatically at the standard rate of ₹399/month. You get complete, unrestricted access to all 5,300+ animated video exercises, guided workout player, full-screen rest timers, automatic weight suggestions, custom meal plans, and cloud backup. You can cancel anytime with 1 tap."
+      a: "Right now, you can get the Fit Ninja Launch Pass for just ₹99 for your first month (less than ₹4/day). After month 1, your membership renews automatically at the standard rate of ₹399/month. You get complete, unrestricted access to all 4,000+ animated video exercises, guided workout player, full-screen rest timers, automatic weight suggestions, custom meal plans, and cloud backup. You can cancel anytime with 1 tap."
     },
     {
       q: "Why is there no free plan or ad-supported version?",
@@ -73,7 +73,7 @@ export default function Landing() {
   const values = [
     {
       icon: <Video size={22} color="#38bdf8" />,
-      title: "5,300+ HD Looping Form Guides",
+      title: "4,000+ HD Looping Form Guides",
       desc: "Never feel lost or intimidated by gym machines or complex lifts. Watch crystal-clear 60fps video demonstrations for every barbell, dumbbell, cable, machine, and bodyweight exercise from optimal angles.",
       badge: "Zero Form Guesswork"
     },
@@ -179,7 +179,7 @@ export default function Landing() {
               onMouseEnter={(e) => e.target.style.color = '#fff'}
               onMouseLeave={(e) => e.target.style.color = '#94a3b8'}
             >
-              5,300+ Library
+              4,000+ Library
             </button>
             <a
               href="#sandbox"
@@ -301,7 +301,7 @@ export default function Landing() {
             margin: '0 0 18px',
             fontWeight: '500'
           }}>
-            Never guess what weights to lift or what to eat again. 5,300+ looping animated video exercises, custom workout &amp; diet plans, distraction-free full-screen rest timer, and auto-progression tracking — in a distraction-free, 100% ad-free gym app.
+            Never guess what weights to lift or what to eat again. 4,000+ looping animated video exercises, custom workout &amp; diet plans, distraction-free full-screen rest timer, and auto-progression tracking — in a distraction-free, 100% ad-free gym app.
           </p>
 
           {/* CTA Buttons */}
@@ -364,7 +364,7 @@ export default function Landing() {
             maxWidth: '530px'
           }}>
             <div>
-              <div style={{ fontSize: '18px', fontWeight: '900', color: '#ffffff', lineHeight: 1.1 }}>5,300+</div>
+              <div style={{ fontSize: '18px', fontWeight: '900', color: '#ffffff', lineHeight: 1.1 }}>4,000+</div>
               <div style={{ fontSize: '10px', color: '#94a3b8', textTransform: 'uppercase', fontWeight: '800', marginTop: '3px', letterSpacing: '0.3px' }}>Video Guides</div>
             </div>
             <div>
@@ -503,7 +503,7 @@ export default function Landing() {
 
         
 
-        {/* ── 5,300+ HD VIDEO EXERCISES SHOWCASE ──────────────────── */}
+        {/* ── 4,000+ HD VIDEO EXERCISES SHOWCASE ──────────────────── */}
         <section id="library" style={{ maxWidth: '1140px', margin: '0 auto 80px', width: '100%', boxSizing: 'border-box' }}>
           <div className="ex-showcase-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '16px', marginBottom: '32px' }}>
             <div>
@@ -525,7 +525,7 @@ export default function Landing() {
                 LIBRARY
               </div>
               <h2 className="section-h2" style={{ fontSize: 'clamp(28px, 4vw, 38px)', fontWeight: '900', letterSpacing: '-1px', color: '#fff', margin: '0 0 6px' }}>
-                5,300+ HD Video Exercises
+                4,000+ HD Video Exercises
               </h2>
               <p className="section-sub" style={{ fontSize: '14.5px', color: '#94a3b8', margin: 0 }}>
                 Clean 60fps looping form guides for every barbell, dumbbell, cable, and machine movement.
@@ -677,7 +677,7 @@ export default function Landing() {
               Invest In Real Results. Not Gym Fluff.
             </h2>
             <p className="section-sub" style={{ fontSize: '15.5px', color: '#94a3b8', maxWidth: '640px', margin: '0 auto', lineHeight: 1.6 }}>
-              No ad interruptions between sets. No fake free tiers that hold your data hostage. Just science-backed progressive overload, 5,300+ 60FPS video form guides, and custom nutrition — for less than a cup of chai a day.
+              No ad interruptions between sets. No fake free tiers that hold your data hostage. Just science-backed progressive overload, 4,000+ 60FPS video form guides, and custom nutrition — for less than a cup of chai a day.
             </p>
           </div>
 
@@ -718,7 +718,7 @@ export default function Landing() {
                 Fit Ninja Pro Launch Pass
               </h3>
               <p style={{ fontSize: '14px', color: '#94a3b8', lineHeight: 1.6, margin: '0 auto 24px', maxWidth: '440px' }}>
-                Get unrestricted access to all 5,300+ guides, guided sets, automatic progressive overload, and custom nutrition for just ₹99.
+                Get unrestricted access to all 4,000+ guides, guided sets, automatic progressive overload, and custom nutrition for just ₹99.
               </p>
 
               {/* Pricing & Daily Rate - Symmetrically Centered */}
@@ -749,7 +749,7 @@ export default function Landing() {
                     <div style={{ width: '22px', height: '22px', borderRadius: '50%', background: 'rgba(56, 189, 248, 0.12)', border: '1px solid rgba(56, 189, 248, 0.35)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>
                       <Check size={13} color="#38bdf8" strokeWidth={3} />
                     </div>
-                    <span><strong>5,300+ 60FPS Video Form Guides</strong> for every barbell, dumbbell, cable &amp; machine lift</span>
+                    <span><strong>4,000+ 60FPS Video Form Guides</strong> for every barbell, dumbbell, cable &amp; machine lift</span>
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
                     <div style={{ width: '22px', height: '22px', borderRadius: '50%', background: 'rgba(56, 189, 248, 0.12)', border: '1px solid rgba(56, 189, 248, 0.35)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' }}>
@@ -845,7 +845,7 @@ export default function Landing() {
                 Why Athletes Choose Fit Ninja Over In-Person Trainers &amp; Free Apps
               </h4>
               <p style={{ fontSize: '13.5px', color: '#94a3b8', margin: 0 }}>
-                Get elite guided training with 5,300+ 60FPS video form guides &amp; automatic progressive overload always in your pocket.
+                Get elite guided training with 4,000+ 60FPS video form guides &amp; automatic progressive overload always in your pocket.
               </p>
             </div>
 
@@ -899,7 +899,7 @@ export default function Landing() {
                     <div style={{ width: '18px', height: '18px', borderRadius: '50%', background: 'rgba(56, 189, 248, 0.15)', border: '1px solid rgba(56, 189, 248, 0.4)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '2px' }}>
                       <Check size={11} color="#38bdf8" strokeWidth={3} />
                     </div>
-                    <span><strong>5,300+ 60FPS Video Form Guides</strong> for every barbell &amp; dumbbell lift</span>
+                    <span><strong>4,000+ 60FPS Video Form Guides</strong> for every barbell &amp; dumbbell lift</span>
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
                     <div style={{ width: '18px', height: '18px', borderRadius: '50%', background: 'rgba(56, 189, 248, 0.15)', border: '1px solid rgba(56, 189, 248, 0.4)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '2px' }}>

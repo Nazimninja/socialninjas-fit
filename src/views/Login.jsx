@@ -775,7 +775,7 @@ export default function Login() {
                 gap: '10px'
               }}>
                 {[
-                  { title: '5,300+ HD Video Form Guides', desc: 'Looping 60fps cues for every single lift' },
+                  { title: '4,000+ HD Video Form Guides', desc: 'Looping 60fps cues for every single lift' },
                   { title: 'Smart Rest Timers & Audio Cues', desc: 'Interval countdown beeps keep your tempo sharp' },
                   { title: 'Muscle Recovery Heatmaps', desc: 'Real-time anatomical front & back fatigue tracking' },
                   { title: 'Greyskull LP Overload Engine', desc: 'Auto-computes your target weights next session' }

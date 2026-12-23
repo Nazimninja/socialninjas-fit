@@ -8,7 +8,7 @@ A fully personalized fitness and nutrition coaching web app built for commercial
 - **4 diet types** — Non-veg, Eggetarian, Vegetarian, Vegan meal plans (fully separate menus)
 - **4 goal types** — Muscle gain, Fat loss, Weight gain, General fitness
 - **Calorie & macro engine** — Mifflin-St Jeor BMR + activity multiplier, goal-adjusted targets
-- **5,300+ Exercise demos** — Looping HD video form cues for every exercise
+- **4,000+ Exercise demos** — Looping HD video form cues for every exercise
 - **Set tracking** — Tap-to-complete sets per exercise, day completion tracking
 - **Custom meal logging** — Add any meal with kcal + protein tracking
 - **Custom exercise logging** — Add any exercise with sets, reps, weight
@@ -106,7 +106,7 @@ To store user data in the cloud instead of localStorage:
 
 | Plan | Price | Access |
 |------|-------|--------|
-| Fit Ninja Pro | ₹399/month | Unlimited 5,300+ Exercises, Smart Rest Timer, Macro Coach |
+| Fit Ninja Pro | ₹399/month | Unlimited 4,000+ Exercises, Smart Rest Timer, Macro Coach |
 
 ## License
 

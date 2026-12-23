@@ -86,7 +86,7 @@ export default function AthleteHeroVisual() {
             }}
           >
             <Dumbbell size={12} color="#38bdf8" />
-            <span style={{ fontSize: '10.5px', fontWeight: '800', color: '#fff' }}>5,300+ Guides</span>
+            <span style={{ fontSize: '10.5px', fontWeight: '800', color: '#fff' }}>4,000+ Guides</span>
           </div>
 
           {/* Top Right: Live Status Pill */}
@@ -160,7 +160,7 @@ export default function AthleteHeroVisual() {
             <Dumbbell size={14} color="#38bdf8" />
           </div>
           <div className="chip-content">
-            <span className="chip-val">5,300+</span>
+            <span className="chip-val">4,000+</span>
             <span className="chip-lbl">Guides</span>
           </div>
         </div>
